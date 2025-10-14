@@ -23,8 +23,3 @@ I'm looking to collaborate on innovative projects in the web development and tec
 
 ---
 
-## Profile Views
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username Maria Saeed&color=blue" alt="Profile Views" />
-</p>
